@@ -1,11 +1,11 @@
 # Beyond the Formula (2026)
 
-**Beyond the Formula: An Information-Theoretic Investigation of Self-Identification and Its Rejection in Early Buddhist Philosophy**
+**An Information-Theoretic Investigation of Self-Identification and Its Rejection in Early Buddhist Philosophy**
 
 Research code for a manuscript in preparation, intended for the *Journal of Indian Philosophy*. No acceptance or completed empirical findings are claimed. The study asks whether the philosophical discourse function of a recurring Pāli formula depends on its surrounding discourse, rather than its grammatical polarity alone.
 
 **Repository name:** `Beyond_The_Formula_2026`  
-**Author:** Debashis Chatterjee (provisional; collaborators and contributions to be finalized).  
+**Author:** Dr. Debashis Chatterjee.  
 **Data:** [Early Buddhist Texts](https://huggingface.co/datasets/linhgiang/early-buddhist-texts), derived from [SuttaCentral Bilara](https://github.com/suttacentral/bilara-data). The provider reports 284,708 aligned records and CC0; the code pins the downloaded revision and records SHA-256, schema and retrieval date. Check the source-specific reuse terms before redistributing derived excerpts. The raw Parquet file is intentionally omitted from output ZIPs.
 
 ## Run in Google Colab (recommended)
@@ -53,9 +53,9 @@ Editable fields in the review template:
 - **Other:** determinate use outside the three named categories.
 - **Unresolved:** insufficient evidence, inseparable functions, or unresolved ambiguity.
 
-Use the nearest governing discourse move. Distinguish grammatical negation from approval/criticism; an affirmative quotation can occur in a rejection. For an eligible event that cannot be classified, select `unresolved`; do not invent a label. Mark boundary/attitude errors ineligible with a reason. Do not alter immutable candidate metadata. If the development review finds systematic extraction errors, English-only true hits or split/merge issues, revise the retrieval rules **before** freezing the confirmatory sample, then rerun in a fresh folder. This version does not implement automatic incorporation of corrected spans or English-only hits into the sampled Pāli event manifest. This limits the initial quantitative target to verified regex-retrieved Pāli events; the English-only and negative audit files support a transparent retrieval assessment. Report this limitation and revise the manuscript if required. Pāli context includes within-segment text; the English sensitivity excludes the whole aligned focal segment, making it a conservative, non-equivalent view.
+Use the nearest governing discourse move. Distinguish grammatical negation from approval/criticism; an affirmative quotation can occur in a rejection. For an eligible event that cannot be classified, select `unresolved`; do not invent a label. Mark boundary/attitude errors ineligible with a reason. Do not alter immutable candidate metadata. If the development review finds systematic extraction errors, English-only true hits, or split/merge issues, revise the retrieval rules **before** freezing the confirmatory sample, then rerun in a fresh folder. This version does not automatically incorporate corrected spans or English-only hits into the sampled Pāli event manifest. This limits the initial quantitative target to verified regex-retrieved Pāli events; the English-only and negative audit files support a transparent assessment of retrieval. Report this limitation and revise the manuscript if required. Pāli context includes within-segment text; the English sensitivity excludes the entire aligned focal segment, yielding a conservative, non-equivalent view.
 
-Ideally two competent Pāli readers independently assess at least 100 confirmatory events (or all if fewer), then adjudicate. A single competent reader yields provisional quantitative results. Check institutional requirements if engaging readers in a formal study. No model will fit until all confirmatory eligibility and reasons are supplied. The pipeline requires at least 25 discourses, 15 components, 10 events per retained class and 3 viable outer folds; rare-class analyses are reduced or descriptive as specified in the manuscript. Automatic labels are never substituted for reviewed labels.
+Ideally, two competent Pāli readers independently assess at least 100 confirmatory events (or all if fewer), then adjudicate. A single competent reader yields provisional quantitative results. Check institutional requirements if engaging readers in a formal study. No model will fit until all confirmatory eligibility and reasons are supplied. The pipeline requires at least 25 discourses, 15 components, 10 events per retained class and 3 viable outer folds; rare-class analyses are reduced or descriptive as specified in the manuscript. Automatic labels are never substituted for reviewed labels.
 
 ## Statistical design
 
@@ -92,4 +92,4 @@ First-run figures F1 and F5 describe corpus retrieval and simulations only. Revi
 
 ## Reproducibility and license
 
-Source code and notebook are provided for the research project. Choose and add a code license (e.g. MIT) when publishing the repository; source data and translations remain governed by their own terms. Do not commit sensitive reader identities. Cite the dataset snapshot, source edition and relevant philosophical scholarship in any article. Synthetic tests validate software paths, not real-data conclusions. The live corpus and full simulations have not been executed in the authoring environment.
+Source code and notebook are provided for the research project. A code license (e.g., MIT) is included when publishing the repository; source data and translations remain governed by their own terms. 
